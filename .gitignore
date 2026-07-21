@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+# Full CIC-DDoS2019 CSVs — download separately, see README
+comb2019.csv
+real_comb.csv
+best_model.h5
